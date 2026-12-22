@@ -1,0 +1,38 @@
+RallyPilot Mobile 1.0 — Kiểm tra phần Java độc lập, không Android SDK.
+Ảnh tham khảo gốc thu nhỏ 375x812:
+/tmp/rallyrefs/gggggggggg.png: HOME (35 ms)
+/tmp/rallyrefs/rally11.png: REPORT (2 ms)
+/tmp/rallyrefs/rally_1.png: MAP (6 ms)
+/tmp/rallyrefs/rally_2.png: CHAT (23 ms)
+/tmp/rallyrefs/rally_3.png: CHAT green@217,641 green@217,455 (32 ms)
+/tmp/rallyrefs/rally_4.png: MAP (6 ms)
+/tmp/rallyrefs/rally_5.png: DETAIL_JOIN (6 ms)
+/tmp/rallyrefs/rally_6.png: LIST green@291,515 gray@291,372 (27 ms)
+/tmp/rallyrefs/rally_7.png: BLOCKED (4 ms)
+/tmp/rallyrefs/rally_8.png: RESULT (8 ms)
+PASS: 10 known states, two green/one gray in list and chat; per-invite 3 retries; blocked confirm; no tap on unknown.
+Tham gia trong chat (1/3) @641
+Tham gia trong chat (1/3) @455
+Tham gia trong chat (2/3) @641
+Tham gia trong chat (2/3) @455
+Tham gia trong chat (3/3) @641
+Tham gia trong chat (3/3) @455
+Mô phỏng ảnh cùng bố cục ở 720x1604:
+/tmp/rallyrefs_phone/gggggggggg.png: HOME (39 ms)
+/tmp/rallyrefs_phone/rally11.png: REPORT (6 ms)
+/tmp/rallyrefs_phone/rally_1.png: MAP (12 ms)
+/tmp/rallyrefs_phone/rally_2.png: CHAT (37 ms)
+/tmp/rallyrefs_phone/rally_3.png: CHAT green@217,641 green@217,455 (31 ms)
+/tmp/rallyrefs_phone/rally_4.png: MAP (5 ms)
+/tmp/rallyrefs_phone/rally_5.png: DETAIL_JOIN (7 ms)
+/tmp/rallyrefs_phone/rally_6.png: LIST green@291,515 gray@291,372 (17 ms)
+/tmp/rallyrefs_phone/rally_7.png: BLOCKED (1 ms)
+/tmp/rallyrefs_phone/rally_8.png: RESULT (1 ms)
+PASS: 10 known states, two green/one gray in list and chat; per-invite 3 retries; blocked confirm; no tap on unknown.
+Tham gia trong chat (1/3) @641
+Tham gia trong chat (1/3) @455
+Tham gia trong chat (2/3) @641
+Tham gia trong chat (2/3) @455
+Tham gia trong chat (3/3) @641
+Tham gia trong chat (3/3) @455
+Chưa kiểm tra build APK, dịch vụ Trợ năng, quyền ColorOS, tốc độ trên điện thoại thật hoặc gửi chat thật.
